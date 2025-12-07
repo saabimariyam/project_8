@@ -8,11 +8,15 @@ body {
 
 /* main section */
 .mainContent {
-    background: url("background.jpeg");
+    background: 
+    linear-gradient(90deg, rgba(255,145,175,0.7), rgba(118,54,255,0.6), rgba(0,180,255,0.7)),
+    url("background.jpeg");
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
     height: 100vh;
 }
+
 
 /* navbar section */
 .navbar {
@@ -90,7 +94,6 @@ body {
     text-transform: uppercase;
     margin-bottom: 15px;
     letter-spacing: 1px;
-
 }
 
 .mainText {
