@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffff;
+    height: 130vh;
+}
+
+/* main section */
+.mainContent {
+    background: url("background.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+/* navbar section */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: transparent;
+    text-transform: uppercase;
+}
+
+.navLogo {
+    font-weight: 600;
+    font-size: 30px;
+    margin-left: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navMenu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-size: 12px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.navMenu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navBtn {
+    display: flex;
+    gap: 15px;
+    justify-content: baseline;
+}
+
+.navbtn1 {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 8px 13px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+    border: 2px solid rgb(198, 207, 162);
+    cursor: pointer;
+}
+
+.navbtn2 {
+    background-color: gold;
+    font-size: 10px;
+    padding: 8px 13px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+    border: none;
+    font-weight: bold;
+    margin-right: 40px;
+    cursor: pointer;
+}
+
+/* head section */
+.main {
+    padding: 100px;
+    margin-top: 45px;
+
+}
+
+.mainHeading {
+    font-size: 40px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+
+}
+
+.mainText {
+    font-size: 15px;
+    letter-spacing: 2px;
+    font-weight: 400;
+    line-height: 1.4;
+    max-width: 900px;
+}
+
+/* container section */
+.container {
+    margin-top: -80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.card {
+    background: #ede9e9;
+    color: black;
+    padding: 30px;
+    width: 300px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-weight: bold;
+}
